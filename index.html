@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMEN — умные светильники</title>
+<meta name="description" content="LUMEN — светильники, которые меняют настроение комнаты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">LUMEN<i></i></a>
+  <nav>
+    <a href="#shop">Каталог</a>
+    <a href="#features">Технологии</a>
+    <a href="#faq">Вопросы</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn">Корзина <b id="cartCount">0</b></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <span class="pill reveal">Новая коллекция 2027</span>
+      <h1 id="heroTitle" aria-label="Свет, который чувствует тебя">Свет, который <em>чувствует</em> тебя</h1>
+      <p class="lead reveal">Умные светильники с 16 млн оттенков, сценариями и мягким плавным светом. Выбери цвет — и посмотри, как изменится всё вокруг.</p>
+      <div class="hero-actions reveal">
+        <a href="#shop" class="btn primary">Выбрать лампу</a>
+        <a href="#features" class="btn ghost">Как это работает</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="lamp lamp-orb hero-lamp" id="heroLamp"><span class="shade"></span><span class="stand"></span></div>
+      <div class="swatches" id="heroSwatches"></div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Тёплый свет</span><span>✦</span><span>Холодный свет</span><span>✦</span><span>Сценарии</span><span>✦</span><span>Голосовое управление</span><span>✦</span>
+      <span>Тёплый свет</span><span>✦</span><span>Холодный свет</span><span>✦</span><span>Сценарии</span><span>✦</span><span>Голосовое управление</span><span>✦</span>
+    </div>
+  </div>
+
+  <section class="section" id="shop">
+    <div class="head reveal">
+      <h2>Коллекция</h2>
+      <p>Три формы, четыре настроения. Цвет можно менять в приложении в любой момент.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="head reveal">
+      <h2>Свет с характером</h2>
+      <p>Всё, что нужно, чтобы вечер стал уютнее.</p>
+    </div>
+    <div class="features">
+      <article class="feature reveal"><span>01</span><h3>16 млн оттенков</h3><p>Плавные переходы без мерцания и резких скачков яркости.</p></article>
+      <article class="feature reveal"><span>02</span><h3>Сценарии</h3><p>«Кино», «Фокус», «Закат» и «Вечеринка» включаются одним касанием.</p></article>
+      <article class="feature reveal"><span>03</span><h3>Умный дом</h3><p>Работает с популярными голосовыми помощниками и Wi‑Fi сетями.</p></article>
+      <article class="feature reveal"><span>04</span><h3>Автономность</h3><p>До 12 часов света от встроенного аккумулятора.</p></article>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat reveal"><b data-count="16">0</b><small>млн оттенков</small></div>
+    <div class="stat reveal"><b data-count="12">0</b><small>часов работы</small></div>
+    <div class="stat reveal"><b data-count="48">0</b><small>тысяч клиентов</small></div>
+    <div class="stat reveal"><b data-count="2">0</b><small>года гарантии</small></div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="head reveal"><h2>Частые вопросы</h2></div>
+    <div class="faq reveal">
+      <details><summary>Нужен ли хаб для подключения?</summary><p>Нет, лампы подключаются напрямую к Wi‑Fi и Bluetooth.</p></details>
+      <details><summary>Сколько длится доставка?</summary><p>В среднем 2–4 дня по России, по Москве — на следующий день.</p></details>
+      <details><summary>Можно ли вернуть лампу?</summary><p>Да, в течение 30 дней, если упаковка и комплект не повреждены.</p></details>
+      <details><summary>Есть ли гарантия?</summary><p>Мы даём 2 года гарантии на все светильники LUMEN.</p></details>
+    </div>
+  </section>
+
+  <section class="section cta reveal">
+    <h2>Будь первым в курсе новинок</h2>
+    <form id="subscribe">
+      <input type="email" id="email" placeholder="your@email.com" required>
+      <button class="btn primary">Подписаться</button>
+    </form>
+  </section>
+</main>
+
+<footer><span>© 2027 LUMEN</span><span>Сделано с любовью к свету</span></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head"><h3>Корзина</h3><button id="closeCart" class="close" aria-label="Закрыть">✕</button></div>
+  <div class="cart-list" id="cartList"></div>
+  <div class="cart-foot">
+    <div class="total"><span>Итого</span><b id="cartTotal">0 ₽</b></div>
+    <button class="btn primary full" id="checkout">Оформить заказ</button>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script type="module" src="src/js/main.js"></script>
+</body>
+</html>
